@@ -1,7 +1,7 @@
 {
     "manifest_version": 3,
     "name": "Google Maps Scraper",
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "One click to extract B2B Local leads from Google Maps result pages and export leads  to CSV files.",
     "icons": {
         "16": "icons/icon16.png",
@@ -440,6 +440,12 @@
         ],
         "matches": ["<all_urls>"]
     }],
+    "externally_connectable": {
+        "matches": [
+            "https://*.productivityimprover.com/*",
+            "http://localhost/*"
+        ]
+    },
     "permissions": ["storage", "scripting"],
     "host_permissions": [
         "*://*.productivityimprover.com/",
